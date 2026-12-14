@@ -35,23 +35,6 @@ La solución se desarrolló en Python y utiliza un archivo CSV como fuente de da
 - Actualización del saldo durante la ejecución del programa.
 - Manejo de errores de entrada.
 
-## Demostración del funcionamiento
-
-### 1. Solicitud aprobada
-![Solicitud aprobada](capturas_chatbot/01_solicitud_aprobada.png)
-
-### 2. Solicitud rechazada
-![Solicitud rechazada](capturas_chatbot/02_solicitud_rechazada.png)
-
-### 3. Empleado inexistente
-![Empleado inexistente](capturas_chatbot/03_empleado_inexistente.png)
-
-### 4. Validación de datos
-![Validación de datos](capturas_chatbot/04_validacion_datos.png)
-
-### 5. Empleado sin días disponibles
-![Saldo cero](capturas_chatbot/05_saldo_cero.png)
-
 ## 📸 Demostración del funcionamiento
 
 A continuación se presentan diferentes escenarios de ejecución del chatbot, mostrando las validaciones y respuestas implementadas.
