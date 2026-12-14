@@ -1,202 +1,164 @@
-# TPI - Organización Empresarial
+# Gestión de Vacaciones – Chatbot en Python
 
-## Integrantes
+**Automatización de procesos administrativos mediante programación y modelado BPMN 2.0.**
 
-* Mayra Palacios
-* Ammiel Vainstein
+Proyecto desarrollado como Trabajo Práctico Integrador de la materia Organización Empresarial de la Tecnicatura Universitaria en Programación a Distancia de la Universidad Tecnológica Nacional (UTN).
 
-## Comisiones
+## Descripción del proyecto
 
-15 y 8
+El proyecto propone una solución para automatizar la gestión de solicitudes de vacaciones de una empresa ficticia denominada TechSolutions S.A.
 
-## Materia
+El proceso original se realizaba manualmente mediante correos electrónicos y validaciones del área de Recursos Humanos.
 
-Organización Empresarial
+Como propuesta de mejora, se diseñó un chatbot que permite consultar los días disponibles de vacaciones y evaluar solicitudes mediante reglas de negocio.
 
-## Profesor
+La solución se desarrolló en Python y utiliza un archivo CSV como fuente de datos simulada.
 
-Mario López
+## Objetivos
 
-## Tutor
+- Analizar un proceso administrativo y detectar oportunidades de mejora.
+- Modelar el proceso actual (AS-IS) y el proceso optimizado (TO-BE).
+- Diseñar un flujo automatizado para la gestión de vacaciones.
+- Implementar validaciones y reglas de negocio.
+- Aplicar fundamentos de programación para resolver un problema organizacional.
+- Documentar el desarrollo y utilizar GitHub para el control de versiones.
 
-Pablo García
+## Funcionalidades implementadas
 
-## Carrera
+- Solicitud y validación del número de legajo.
+- Búsqueda de empleados en un archivo CSV.
+- Consulta de días de vacaciones disponibles.
+- Validación de cantidades numéricas.
+- Control de cantidades negativas o iguales a cero.
+- Evaluación del saldo disponible.
+- Aprobación o rechazo de solicitudes.
+- Actualización del saldo durante la ejecución del programa.
+- Manejo de errores de entrada.
 
-Tecnicatura Universitaria en Programación a Distancia (UTN)
+## Tecnologías y herramientas
 
----
+| Tecnología | Aplicación |
+|---|---|
+| Python | Desarrollo de la lógica del chatbot |
+| CSV | Almacenamiento simulado de empleados |
+| Git | Control de versiones |
+| GitHub | Gestión del repositorio |
+| Draw.io | Modelado de procesos |
+| Bizagi Modeler | Diagramas BPMN 2.0 |
 
-# Tema del Proyecto
+## Arquitectura y funcionamiento
 
-**Automatización del proceso de gestión de vacaciones mediante un chatbot.**
+El programa se organiza mediante funciones que separan las principales responsabilidades:
 
----
+1. `cargar_empleados()`: carga los registros del archivo CSV.
+2. `buscar_empleado()`: localiza un empleado por su legajo.
+3. `solicitar_legajo()`: solicita y valida el ingreso del legajo.
+4. `solicitar_dias()`: solicita y valida la cantidad de días.
+5. `actualizar_saldo()`: modifica el saldo del empleado en memoria.
+6. `ejecutar_bot()`: coordina el flujo principal del sistema.
 
-# Descripción
+La lógica utiliza estructuras condicionales y ciclos para controlar las decisiones y validaciones del proceso.
 
-El presente trabajo tiene como objetivo analizar y optimizar el proceso de solicitud de vacaciones dentro de una organización.
+## Reglas de negocio
 
-Actualmente, este procedimiento se realiza de forma manual mediante correos electrónicos y validaciones efectuadas por el área de Recursos Humanos, lo que genera demoras, errores de registro y una experiencia poco eficiente para los empleados.
+- El legajo debe existir en el registro de empleados.
+- El empleado debe tener días disponibles.
+- La cantidad solicitada debe ser un número entero positivo.
+- Los días solicitados no pueden superar el saldo disponible.
+- Cuando la solicitud cumple las condiciones, se aprueba y se descuenta el saldo en memoria.
 
-Como propuesta de mejora, se plantea la implementación de un chatbot capaz de gestionar solicitudes de vacaciones de manera automática, validando la existencia del empleado, consultando el saldo disponible de días y aprobando o rechazando solicitudes según las reglas de negocio definidas.
+## Modelado de procesos BPMN
 
-El proyecto integra conceptos de modelado de procesos mediante BPMN 2.0, gestión de estados, validación de datos, simulación de persistencia y automatización de procesos administrativos.
+Como parte del análisis organizacional se diseñaron dos modelos:
 
----
+- **AS-IS:** representa el proceso manual de solicitud de vacaciones.
+- **TO-BE:** representa la propuesta de automatización mediante el chatbot.
 
-# Objetivos
+Los diagramas se encuentran incluidos en la documentación del proyecto.
 
-* Analizar un proceso administrativo existente.
-* Modelar el proceso actual (AS-IS).
-* Diseñar un proceso optimizado (TO-BE).
-* Simular un chatbot capaz de ejecutar el proceso.
-* Implementar una máquina de estados para controlar el flujo de interacción.
-* Aplicar validaciones y manejo de errores.
-* Utilizar GitHub como herramienta de gestión y control de versiones.
+## Ejecución del proyecto
 
----
+### Requisitos
 
-# Tecnologías y Herramientas Utilizadas
+- Python instalado.
+- Git (opcional, para clonar el repositorio).
 
-* Python
-* CSV (Base de datos simulada)
-* GitHub
-* BPMN 2.0
-* Draw.io
-* Bizagi Modeler
-* ChatGPT
-* Claude
+### Instalación
 
----
+Clonar el repositorio:
 
-# Funcionalidades del Chatbot
-
-* Solicitar número de legajo.
-* Verificar existencia del empleado.
-* Consultar saldo disponible de vacaciones.
-* Solicitar cantidad de días requeridos.
-* Aprobar o rechazar solicitudes.
-* Actualizar el saldo disponible.
-* Gestionar errores de entrada.
-* Mantener el contexto mediante una máquina de estados.
-
----
-
-# Estructura del Repositorio
-
-```text
-TPI-Organizacion-Empresarial
-│
-├── README.md
-│
-├── chatbot
-│   ├── chatbot_vacaciones.py
-│   └── empleados.csv
-│
-├── base_datos
-│   ├── empleados.csv
-│   └── Base de datos original.xlsx
-│
-├── capturas
-│   ├── Capturas IA - Chat GPT.pdf
-│   └── Pregunta Claude.pdf
-│
-└── documentacion
-    └── TPI_Organizacion_Empresarial.pdf
+```bash
+git clone https://github.com/MayPalacios401/TPI-Organizacion-Empresarial.git
 ```
 
----
+Ingresar a la carpeta del chatbot:
 
-# Ejecución del Proyecto
+```bash
+cd TPI-Organizacion-Empresarial/chatbot
+```
 
-1. Descargar o clonar el repositorio.
-2. Abrir la carpeta `chatbot`.
-3. Verificar que el archivo `empleados.csv` se encuentre dentro de dicha carpeta.
-4. Ejecutar el programa con el siguiente comando:
+Ejecutar:
 
 ```bash
 python chatbot_vacaciones.py
 ```
 
-5. Ingresar el número de legajo solicitado por el sistema.
-6. Seguir las instrucciones mostradas por el chatbot hasta completar la solicitud de vacaciones.
+El archivo `empleados.csv` debe permanecer en la misma carpeta que el programa.
 
----
+No se requieren dependencias externas para la versión actual.
 
-# Base de Datos Simulada
+## Escenarios contemplados
 
-El sistema utiliza un archivo CSV denominado `empleados.csv` para almacenar la información de los empleados y sus días de vacaciones disponibles.
+| Escenario | Resultado |
+|---|---|
+| Legajo válido | Se consulta el saldo |
+| Legajo inexistente | Se informa el error |
+| Entrada no numérica | Se solicita un valor válido |
+| Saldo en cero | Se finaliza el proceso |
+| Cantidad negativa o cero | Se solicita una cantidad válida |
+| Saldo insuficiente | Se rechaza la solicitud |
+| Saldo suficiente | Se aprueba y descuenta el saldo |
 
-El archivo se encuentra tanto en la carpeta `base_datos` como en la carpeta `chatbot`, con el objetivo de facilitar la ejecución del programa y conservar una copia de referencia dentro de los datos del proyecto.
+## Limitaciones y mejoras futuras
 
-### Campos principales
+La versión desarrollada corresponde a una simulación funcional por consola.
 
-* Legajo
-* Nombre
-* Días disponibles
-* Estado
+Como posibles evoluciones se identifican:
 
----
+- Implementar persistencia de los cambios en el archivo CSV.
+- Incorporar una máquina de estados explícita.
+- Permitir reintentos ante solicitudes rechazadas.
+- Validar el estado activo del empleado.
+- Integrar el chatbot con Telegram mediante una API.
+- Incorporar una base de datos relacional.
+- Desarrollar pruebas automatizadas.
 
-# BPMN
+## Aprendizajes
 
-El proyecto incluye:
+Este proyecto permitió integrar conocimientos de programación con análisis de procesos empresariales.
 
-* Diagrama BPMN AS-IS (proceso actual).
-* Diagrama BPMN TO-BE (proceso automatizado).
+Se trabajó sobre la identificación de problemas operativos, el diseño de una propuesta de mejora, la traducción de reglas de negocio a código y la documentación de una solución tecnológica.
 
-Ambos modelos representan las actividades del usuario, las acciones del sistema y los puntos de decisión necesarios para la gestión de vacaciones.
+También permitió comprender la importancia de mantener coherencia entre el modelado de procesos, las reglas de negocio y la implementación.
 
----
+## Documentación
 
-# Gestión de Estados
+El repositorio incluye:
 
-El chatbot implementa una máquina de estados que permite identificar en qué etapa del proceso se encuentra cada usuario.
+- Documentación completa del Trabajo Práctico Integrador.
+- Diagramas BPMN AS-IS y TO-BE.
+- Base de datos simulada.
+- Código fuente del chatbot.
+- Material de consulta y documentación del proceso.
 
-### Estados principales
+## Autores
 
-* Inicio
-* Esperando Legajo
-* Validando Empleado
-* Mostrando Saldo
-* Esperando Solicitud
-* Evaluando Solicitud
-* Solicitud Aprobada
-* Solicitud Rechazada
-* Fin
+- Mayra Palacios
+- Ammiel Vainstein
 
----
+**Carrera:** Tecnicatura Universitaria en Programación a Distancia – UTN.
 
-# Robustez
+**Materia:** Organización Empresarial.
 
-El sistema contempla distintos escenarios de error:
-
-* Legajo inexistente.
-* Texto en lugar de valores numéricos.
-* Solicitud de más días que los disponibles.
-* Cantidades negativas o inválidas.
-* Saldo disponible igual a cero.
-
----
-
-# Uso de Inteligencia Artificial
-
-Durante el desarrollo del proyecto se utilizaron ChatGPT y Claude como herramientas de apoyo para:
-
-* Diseño inicial del proceso.
-* Identificación de caminos felices e infelices.
-* Revisión de la coherencia entre BPMN, máquina de estados y código.
-* Generación de ejemplos de pruebas.
-* Revisión de documentación.
-
-Todas las respuestas obtenidas fueron analizadas, adaptadas y validadas por los integrantes antes de ser incorporadas al trabajo final.
-
----
-
-# Repositorio Académico
-
-Trabajo Práctico Integrador desarrollado para la materia Organización Empresarial de la Tecnicatura Universitaria en Programación a Distancia (UTN).
-
-**Año: 2026**
+**Año:** 2026.
 
