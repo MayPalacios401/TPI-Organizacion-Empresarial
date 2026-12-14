@@ -102,14 +102,22 @@ La lógica utiliza estructuras condicionales y ciclos para controlar las decisio
 - Los días solicitados no pueden superar el saldo disponible.
 - Cuando la solicitud cumple las condiciones, se aprueba y se descuenta el saldo en memoria.
 
-## Modelado de procesos BPMN
+## Modelado de procesos BPMN 2.0
 
-Como parte del análisis organizacional se diseñaron dos modelos:
+Como parte del análisis organizacional, se modeló el proceso de gestión de vacaciones en dos etapas:
 
-- **AS-IS:** representa el proceso manual de solicitud de vacaciones.
-- **TO-BE:** representa la propuesta de automatización mediante el chatbot.
+### Proceso actual (AS-IS)
 
-Los diagramas se encuentran incluidos en la documentación del proyecto.
+Representa el procedimiento manual de solicitud, validación y aprobación de vacaciones, identificando oportunidades de mejora.
+
+![Diagrama BPMN AS-IS](diagramas/diagrama_bpmn_as_is.png)
+
+### Proceso propuesto (TO-BE)
+
+Representa la propuesta de automatización del proceso mediante un chatbot, incorporando validaciones y reglas de negocio.
+
+![Diagrama BPMN TO-BE](diagramas/diagrama_bpmn_to_be.png)
+
 
 ## Ejecución del proyecto
 
