@@ -52,6 +52,40 @@ La solución se desarrolló en Python y utiliza un archivo CSV como fuente de da
 ### 5. Empleado sin días disponibles
 ![Saldo cero](capturas_chatbot/05_saldo_cero.png)
 
+## 📸 Demostración del funcionamiento
+
+A continuación se presentan diferentes escenarios de ejecución del chatbot, mostrando las validaciones y respuestas implementadas.
+
+### 1. Solicitud de vacaciones aprobada
+
+El sistema verifica que el empleado tenga días disponibles y aprueba la solicitud cuando cumple las reglas de negocio.
+
+![Solicitud aprobada](chatbot/capturas_chatbot/01_solicitud_aprobada.png)
+
+### 2. Solicitud rechazada por saldo insuficiente
+
+El chatbot identifica cuando la cantidad de días solicitados supera el saldo disponible.
+
+![Solicitud rechazada](chatbot/capturas_chatbot/02_solicitud_rechazada.png)
+
+### 3. Validación de empleado inexistente
+
+El sistema verifica la existencia del legajo ingresado antes de continuar con el proceso.
+
+![Empleado inexistente](chatbot/capturas_chatbot/03_empleado_inexistente.png)
+
+### 4. Validación de datos ingresados
+
+Se contemplan entradas inválidas y cantidades de días que no cumplen las condiciones establecidas.
+
+![Validación de datos](chatbot/capturas_chatbot/04_validacion_datos.png)
+
+### 5. Empleado sin días disponibles
+
+El sistema identifica cuando un empleado no dispone de días de vacaciones para solicitar.
+
+![Saldo cero](chatbot/capturas_chatbot/05_saldo_cero.png)
+
 
 ## Tecnologías y herramientas
 
